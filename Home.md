@@ -1,0 +1,6 @@
+- http://www.node-spotify.com/
+- https://developer.spotify.com/web-api/tutorial/
+- https://www.npmjs.com/package/spotify-client
+- https://github.com/JMPerez/spotify-web-api-js
+- https://github.com/drb/spotipi
+- https://github.com/hughrawlinson/spotify-js
